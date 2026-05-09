@@ -1,0 +1,125 @@
+# ── Base de datos ─────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# Excepción: si quieres versionar una DB de ejemplo, comenta las líneas
+# de arriba y descomenta la siguiente:
+# !example.db
+
+
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Distribución / empaquetado
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.pyre/
+
+# Tests
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+
+# ── Entornos virtuales ────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+.venv
+pyvenv.cfg
+
+
+# ── NiceGUI ───────────────────────────────────────────────────────
+# Caché interno de NiceGUI (assets compilados)
+.nicegui/
+
+
+# ── IDEs ──────────────────────────────────────────────────────────
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Spyder
+.spyderproject.cfg
+.spyproject/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+
+# ── Sistema operativo ─────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+
+# ── Logs ──────────────────────────────────────────────────────────
+*.log
+logs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+# ── Variables de entorno / secretos ──────────────────────────────
+.env
+.env.*
+!.env.example
+secrets.py
+config_local.py
+
+
+# ── Otros ─────────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.swp
+*.orig
